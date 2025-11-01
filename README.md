@@ -35,6 +35,8 @@ npm run reset-project
 
 This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
 
+Note: This repository contains a near-duplicate copy at `MyAppExpo/`. Some example files (`app/hello.tsx`, `app/(tabs)/index.tsx`, and other UI primitives) were merged into the root `app/` for convenience — use the root folder (`.`) as the primary project.
+
 ## Learn more
 
 To learn more about developing your project with Expo, look at the following resources:
